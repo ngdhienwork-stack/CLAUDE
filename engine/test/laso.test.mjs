@@ -1,7 +1,7 @@
-// Kiểm bộ máy lập lá số. Chạy: node engine/test.mjs
+// Kiểm bộ máy lập lá số. Chạy: node engine/test/laso.test.mjs
 // Cách kiểm: gõ lại các bảng tra như in trong sách (không dùng công thức của tuvi.mjs) rồi so từng ô.
-import * as L from "./lich.mjs";
-import * as T from "./tuvi.mjs";
+import * as L from "../lich.mjs";
+import * as T from "../tuvi.mjs";
 
 let dat = 0;
 const loi = [];

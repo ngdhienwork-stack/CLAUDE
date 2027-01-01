@@ -1,0 +1,8 @@
+{
+  "name": "tu-vi-tarot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"engine/test/*.test.mjs\""
+  }
+}
